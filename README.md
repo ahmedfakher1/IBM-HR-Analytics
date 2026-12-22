@@ -1,39 +1,37 @@
 # IBM HR Analytics Dashboard
 
-## overview
+A Power BI report on why employees leave, built on the public IBM HR Analytics sample (a fictional dataset of 1,470 employees).
 
-an interactive hr analytics dashboard built with power bi to analyze employee demographics, job satisfaction, attrition, performance, and workforce trends using the ibm hr dataset.
+![Workforce overview](Dashboard%201.png)
+![Attrition deep dive](Dashboard%202.png)
 
-## key metrics
+## Key figures
 
-* total employees
-* employee attrition
-* average employee age
-* average job satisfaction
+| Metric | Value |
+| --- | --- |
+| Employees | 1,470 |
+| Employees who left | 237 |
+| Attrition rate | 16.1% |
+| Average age | 37 |
+| Average years at the company | 7 |
 
-## dashboard features
+## What the data says
 
-* employee demographics analysis
-* attrition analysis
-* job satisfaction analysis
-* employee performance analysis
-* department analysis
-* job role analysis
-* interactive filters and slicers
+* **Overtime triples the risk:** 30.5% of people working overtime left, against 10.4% of the others.
+* **Sales representatives leave the most:** 33 of 83, almost 40%. Laboratory technicians lost more people (62) at a lower rate of 24%.
+* **The youngest group is the most fragile:** 36% of employees aged 18 to 25 left.
+* **R&D has the most leavers (133) and the lowest department rate,** 13.8%.
+* **Leavers earned less:** $4,787 a month on average, against $6,833 for those who stayed.
 
-## key insights
+## Reading the charts correctly
 
-* the dashboard provides a clear overview of the organization's workforce and employee characteristics.
-* attrition patterns can be analyzed across departments and job roles.
-* job satisfaction can be compared across different employee groups.
-* employee demographics provide insights into the composition of the workforce.
-* the dashboard helps identify important hr patterns and trends.
+The charts show how many people left, not the rate. A large group can have the most leavers and still be the safest, which is why the rates above matter.
 
-## tools
+## Files
 
-* power bi
-* power query
-* dax
-* data cleaning
-* data visualization
-* interactive dashboards
+* `Dashboard 1.png`, `Dashboard 2.png`: report pages
+* `IBM-HR-DATASET.csv`: employee records
+
+## Tools
+
+Power BI, Power Query, DAX
