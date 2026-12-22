@@ -29,6 +29,7 @@ The charts show how many people left, not the rate. A large group can have the m
 
 ## Files
 
+* `IBM HR Analytics.pbix`: the Power BI report
 * `Dashboard 1.png`, `Dashboard 2.png`: report pages
 * `IBM-HR-DATASET.csv`: employee records
 
